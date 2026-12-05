@@ -1,0 +1,4 @@
+Bitwarden Password Manager
+uBlock Origin
+Facebook Container
+Plasma Integration
